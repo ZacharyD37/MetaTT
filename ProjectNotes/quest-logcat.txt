@@ -1,0 +1,154 @@
+--------- beginning of main
+12-09 22:45:07.060 V/Unity   ( 9351): Context Type: GameActivity
+12-09 22:45:07.064 I/Unity   ( 9351): UnityApplication::CreateInstance
+12-09 22:45:07.064 I/Unity   ( 9351): GameActivity Package Version '4.4.0'
+12-09 22:45:07.064 I/Unity   ( 9351): Starting Game Loop
+12-09 22:45:07.069 I/Unity   ( 9351): Handle cmd APP_CMD_START(11)
+12-09 22:45:07.071 I/Unity   ( 9351): Handle cmd APP_CMD_RESUME(12)
+12-09 22:45:07.076 I/Unity   ( 9351): Handle cmd APP_CMD_PAUSE(14)
+12-09 22:45:07.077 I/Unity   ( 9351): Handle cmd APP_CMD_LOW_MEMORY(10)
+12-09 22:45:07.091 I/Unity   ( 9351): Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-09 22:45:07.091 I/Unity   ( 9351): Handle cmd APP_CMD_LOST_FOCUS(8)
+12-09 22:45:07.092 I/Unity   ( 9351): Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-09 22:45:07.095 I/Unity   ( 9351): Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-09 22:45:07.096 I/Unity   ( 9351): Handle cmd APP_CMD_INIT_WINDOW(1)
+12-09 22:45:07.100 I/Unity   ( 9351): MemoryManager: Using 'Dynamic Heap' Allocator.
+12-09 22:45:07.111 I/Unity   ( 9351): SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 3, Memory = 7756mb
+12-09 22:45:07.111 I/Unity   ( 9351): SystemInfo ARM big.LITTLE configuration: 3 big (mask: 0x38), 0 little (mask: 0x0)
+12-09 22:45:07.111 I/Unity   ( 9351): XR UsableCoreMask: 0x38
+12-09 22:45:07.111 I/Unity   ( 9351): ApplicationInfo 'com.zi.metatt', Version '0.1.0', Min API Level '32', Target API Level '34'
+12-09 22:45:07.111 I/Unity   ( 9351): Built from '6000.3/staging' branch, Version '6000.3.24f1 (4e7b9b5b6244)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+12-09 22:45:07.111 I/Unity   ( 9351): Device Model 'Oculus Quest 3', OS 'Android OS 14 (API 34)'
+12-09 22:45:07.312 I/Unity   ( 9351): Company Name: DefaultCompany
+12-09 22:45:07.312 I/Unity   ( 9351): Product Name: MetaTT
+12-09 22:45:07.360 I/Unity   ( 9351): [XR] [517241371120] [22:45:07.360][Info   ] Available Layers: (0)
+12-09 22:45:07.833 I/Unity   ( 9351): XRGeneral Settings awakening...
+12-09 22:45:07.833 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:07.833 I/Unity   ( 9351): UnityEngine.XR.Management.XRGeneralSettings:Awake()
+12-09 22:45:07.833 I/Unity   ( 9351): 
+12-09 22:45:07.897 I/Unity   ( 9351): Loading OpenXR loader library at path: openxr_loader
+12-09 22:45:07.897 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:07.897 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols()
+12-09 22:45:07.897 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:07.897 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:07.897 I/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:07.897 I/Unity   ( 9351): 
+12-09 22:45:07.897 W/Unity   ( 9351): [XR] XR_META_performance_metrics: Attempted to stop before session ready
+12-09 22:45:07.905 I/Unity   ( 9351): [MetaXRFeature] HookGetInstanceProcAddr: 514123355152
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:07.905 I/Unity   ( 9351): Meta.XR.MetaXRFeature:HookGetInstanceProcAddr(IntPtr)
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:HookGetInstanceProcAddr()
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:07.905 I/Unity   ( 9351): 
+12-09 22:45:07.905 I/Unity   ( 9351): [MetaXRFeature] SetClientVersion
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:07.905 I/Unity   ( 9351): Meta.XR.MetaXRFeature:HookGetInstanceProcAddr(IntPtr)
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:HookGetInstanceProcAddr()
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:07.905 I/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:07.905 I/Unity   ( 9351): 
+12-09 22:45:07.955 I/Unity   ( 9351): [XR] [OpenXR Meta] Detected Qualcomm GPU - will destroy fences instead of resetting for better performance
+12-09 22:45:07.955 I/Unity   ( 9351): [XR] [OpenXR Meta] MetaOpenXRVulkanInitializer: Vulkan initialization succeeded
+12-09 22:45:07.972 I/Unity   ( 9351): [XR] [517241371120] [22:45:07.972][Info   ] Available Layers: (0)
+12-09 22:45:08.008 I/Unity   ( 9351): [MetaXRFeature] OpenXR runtime supports XR_META_headset_id extension. MetaXRFeature is enabled.
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:08.008 I/Unity   ( 9351): Meta.XR.MetaXRFeature:OnInstanceCreate(UInt64)
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.IntegratedSubsystemDescriptor`1:Create()
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.Management.XRLoaderHelper:CreateSubsystem(List`1, String)
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:CreateSubsystems()
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:08.008 I/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:08.008 I/Unity   ( 9351): 
+12-09 22:45:08.009 I/Unity   ( 9351): [MetaXRFeature] OnInstanceCreate: 3
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:08.009 I/Unity   ( 9351): Meta.XR.MetaXRFeature:OnInstanceCreate(UInt64)
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.IntegratedSubsystemDescriptor`1:Create()
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.Management.XRLoaderHelper:CreateSubsystem(List`1, String)
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:CreateSubsystems()
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:08.009 I/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:08.009 I/Unity   ( 9351): 
+12-09 22:45:08.012 I/Unity   ( 9351): System Properties:
+12-09 22:45:08.012 I/Unity   ( 9351): 	SystemId=15992298772902969345
+12-09 22:45:08.012 I/Unity   ( 9351): 	VendorId=10291
+12-09 22:45:08.012 I/Unity   ( 9351): 	SystemName=Meta Quest 3
+12-09 22:45:08.012 I/Unity   ( 9351): 	SupportsParametricHaptics=True
+12-09 22:45:08.012 I/Unity   ( 9351): 	SupportsSimultaneousHandsAndControllers=True
+12-09 22:45:08.012 I/Unity   ( 9351): 	ColorSpace=Rec709
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:08.012 I/Unity   ( 9351): Meta.XR.MetaXRFeature:BindFunctionPointers()
+12-09 22:45:08.012 I/Unity   ( 9351): Meta.XR.MetaFeatureBase`1:OnInstanceCreate(UInt64)
+12-09 22:45:08.012 I/Unity   ( 9351): Meta.XR.MetaXRFeature:OnInstanceCreate(UInt64)
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.IntegratedSubsystemDescriptor`1:Create()
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.Management.XRLoaderHelper:CreateSubsystem(List`1, String)
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:CreateSubsystems()
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:08.012 I/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:08.012 I/Unity   ( 9351): 
+12-09 22:45:08.013 W/Unity   ( 9351): ErrorFunctionUnsupported: xrGetInstanceProcAddr failed to get function pointer for 'xrAgenticRegisterExternalToolMETAX1'.
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:08.013 W/Unity   ( 9351): Meta.XR.OpenXRNativeFuncs:GetInstanceDelegate(xrGetInstanceProcAddr, XrInstance, String, TDelegate&)
+12-09 22:45:08.013 W/Unity   ( 9351): Meta.XR.MetaXRFeature:BindFunctionPointers()
+12-09 22:45:08.013 W/Unity   ( 9351): Meta.XR.MetaFeatureBase`1:OnInstanceCreate(UInt64)
+12-09 22:45:08.013 W/Unity   ( 9351): Meta.XR.MetaXRFeature:OnInstanceCreate(UInt64)
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.IntegratedSubsystemDescriptor`1:Create()
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.Management.XRLoaderHelper:CreateSubsystem(List`1, String)
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:CreateSubsystems()
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:08.013 W/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:08.013 W/Unity   ( 9351): 
+12-09 22:45:08.014 W/Unity   ( 9351): ErrorFunctionUnsupported: xrGetInstanceProcAddr failed to get function pointer for 'xrShareSpacesFB'.
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.OpenXRNativeFuncs:GetInstanceDelegate(xrGetInstanceProcAddr, XrInstance, String, TDelegate&)
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaXRFeature:BindSpatialEntityFunctionPointers()
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaXRFeature:BindFunctionPointers()
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaFeatureBase`1:OnInstanceCreate(UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaXRFeature:OnInstanceCreate(UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.IntegratedSubsystemDescriptor`1:Create()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.Management.XRLoaderHelper:CreateSubsystem(List`1, String)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:CreateSubsystems()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:08.014 W/Unity   ( 9351): 
+12-09 22:45:08.014 W/Unity   ( 9351): ErrorFunctionUnsupported: xrGetInstanceProcAddr failed to get function pointer for 'xrShareSpacesMETA'.
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.OpenXRNativeFuncs:GetInstanceDelegate(xrGetInstanceProcAddr, XrInstance, String, TDelegate&)
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaXRFeature:BindSpatialEntityFunctionPointers()
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaXRFeature:BindFunctionPointers()
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaFeatureBase`1:OnInstanceCreate(UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): Meta.XR.MetaXRFeature:OnInstanceCreate(UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.Features.OpenXRFeature:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:ReceiveNativeEvent(NativeEvent, UInt64)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.IntegratedSubsystemDescriptor`1:Create()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.Management.XRLoaderHelper:CreateSubsystem(List`1, String)
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:CreateSubsystems()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-09 22:45:08.014 W/Unity   ( 9351): UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-09 22:45:08.014 W/Unity   ( 9351): 
+12-09 22:45:08.026 W/Unity   ( 9351): Orientation Listener cannot detect orientation.
+12-09 22:45:08.026 I/Unity   ( 9351):     HasWindow = 1, HasFocus = 0
+12-09 22:45:08.026 I/Unity   ( 9351): Handle cmd APP_CMD_WINDOW_RESIZED(3)
+12-09 22:45:08.026 I/Unity   ( 9351): Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+12-09 22:45:08.026 I/Unity   ( 9351): Handle cmd APP_CMD_TERM_WINDOW(2)
+12-09 22:45:08.029 I/Unity   ( 9351): Handle cmd APP_CMD_STOP(15)
+12-09 22:45:08.029 I/Unity   ( 9351): Handle cmd APP_CMD_SAVE_STATE(13)
+12-09 22:45:08.047 I/Unity   ( 9351): Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)

@@ -1,0 +1,6 @@
+APPLIED
+2026-12-09 23:55:29
+Lighting settings: 'Table Tennis Lighting'.
+Active renderers that contribute to the bake: 145.
+Active lights: 6 Baked, 2 Mixed.
+Baked in 37 s. Lightmaps: 512 x 512.

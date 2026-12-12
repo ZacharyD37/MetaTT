@@ -1,0 +1,6 @@
+IMPORTED
+2026-12-02 01:16:56
+Meshes written: 29 (Assembly laminated blade: 3284 vertices, Assembly shaped handle: 754 vertices)
+AssemblyRoom updated: 24 trim marks, 8 colliders, glue area with 181 outline points, 2 rubber sheets.
+Removed Assets/TableTennis/Models/Blade/Blade badge metal.mat
+Removed Assets/TableTennis/Models/Blade/Blade emblem enamel.mat

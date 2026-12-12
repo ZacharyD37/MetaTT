@@ -1,0 +1,7 @@
+APPLIED
+2026-12-07 01:05:22
+Table: 2.740 x 1.525 m, top at 0.760 m, net 152.5 mm high; 3 net colliders.
+'Match ball': copy of 'Machine ball 1', 40 mm across, switched off until a point starts.
+'AI opponent': figure 85 cm behind the far end line, racket with 4 parts copied from 'Play racket - Aigis', AiOpponent.
+'Match scoreboard': 1.00 x 0.44 m at (1.35, 1.30, -0.15) (table space), facing the stand point.
+'Room control': TableTennisMatch. Opponent only: 'AI opponent'. Machine only: 'Serving machine support table', 'Serving machine controls'. Stands aside for: 'Welcome panel', 'Player height panel'.

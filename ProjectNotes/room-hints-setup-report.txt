@@ -1,0 +1,5 @@
+APPLIED
+2026-12-09 22:42:10
+'Welcome panel': titled 'TABLE TENNIS ROOM', first steps and control list rewritten, way to the workshop added, button reads 'PRESS  A  TO CLOSE', closes with A (WelcomePanelClose -> 'a').
+'Assembly tutorial': the foot of the panel names GRIP and TRIGGER and the way to the table tennis room (two lines).
+Build scene list: PlayRoom, AssemblyRoom. The app starts in the first.

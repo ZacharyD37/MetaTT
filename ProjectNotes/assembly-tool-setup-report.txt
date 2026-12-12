@@ -1,0 +1,9 @@
+GRIPS RESET
+2026-12-02 03:07:37
+Inspection light: already gone.
+Real-table placement: dropped 0 emptied entries, 8 items still placed.
+Guided rubber trimming knife: controller grip reset (grip pose 'Natural handle grip', offset (0, 0, -15) mm, turn (0.00, 0.00, 0.00)). Was: offset (0, -5, 45) mm, turn (0.00, 0.00, 0.00).
+Rubber pressing roller: controller grip reset (grip pose 'Natural handle grip', offset (0, 0, -10) mm, turn (0.00, 0.00, 0.00)). Was: offset (0, 0, 50) mm, turn (0.00, 0.00, 0.00).
+Glue bottle: controller grip reset (grip pose 'Controller grip pose', offset (0, -13, -8) mm, turn (-60.00, 0.00, 0.00)). Was: offset (0, -10, 50) mm, turn (35.00, 0.00, 0.00).
+Rubber pressing roller: head is 12 cm long, 4.4 cm across.
+Glue bottle: glue stream updated.

@@ -1,0 +1,11 @@
+APPLIED
+2026-12-07 01:05:12
+Table top at 0.760 m, the player's edge at z = -1.370 (table space). Rackets 28 cm either side of the centre line.
+Play racket - first blade: copied from 'Assembly blade - becomes playable', at (-1.880, 0.767, -1.545) in the room; 8 colliders, mass 0.17 kg, collision detection ContinuousSpeculative, PhysicalHold connected, RacketLock added.
+Play racket - Aigis: copied from 'Assembly blade - Aigis', at (-1.320, 0.767, -1.545) in the room; 8 colliders, mass 0.17 kg, collision detection ContinuousSpeculative, PhysicalHold connected, RacketLock added.
+'Play rackets' under 'Regulation table | 2.740 x 1.525 x 0.760 m': RacketRest looks after 2 rackets.
+Old paddle 'Practice racket - existing asset': switched off (still in the scene).
+'Room control': PlayerHeight (floor = '1 - Table center') and PlayerHeightPanel. Panel 'Player height panel' 0.75 x 0.39 m, closed until Y is pressed.
+'Room control': ServingMachineButtons -> 'a', stands aside for 'Welcome panel', 'Player height panel'.
+'Serving machine controls': hints for speed, spin and landing point; buttons read 'START   ( A )' and 'STOP   ( A )'.
+'Welcome panel': control list and serving note rewritten, button reads 'PRESS  A', closes with A (WelcomePanelClose -> 'a').

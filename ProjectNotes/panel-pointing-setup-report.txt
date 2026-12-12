@@ -1,0 +1,6 @@
+APPLIED
+2026-12-10 00:12:34
+PointableCanvasModule: added to 'EventSystem'. Other input modules on it: 0.
+'Welcome panel': ray surface added ('ISDK_RayCanvasInteraction'), GraphicRaycaster on the canvas, 1 buttons and sliders on it.
+'Serving machine controls': ray surface added ('ISDK_RayCanvasInteraction'), GraphicRaycaster on the canvas, 13 buttons and sliders on it.
+FreeHandPointing: added to 'Room control'.

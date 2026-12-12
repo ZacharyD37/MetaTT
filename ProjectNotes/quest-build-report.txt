@@ -1,0 +1,6 @@
+Succeeded
+Product: MetaTT   Id: com.zi.metatt
+APK: D:\Unity\MetaTT\MetaTT\Builds\Quest\MetaTT.apk
+APK size: 116.7 MB
+Duration: 00:09:05.2901062
+Errors: 0   Warnings: 349

@@ -1,0 +1,8 @@
+APPLIED
+2026-12-06 04:11:28
+Guide panel: instruction text at size 40, checklist with a BLADE and a RUBBER row, progress bar grouped.
+Work mat: now 75 cm wide (x from -0.425 to 0.325), 2 grid lines added.
+Rubber place: outlined square at bench (-0.27, 0.01), 19.2 cm across.
+Mat labels: BLADE and RUBBER, each with a status line and a bar.
+Parts: red rubber on the rubber place, black rubber hidden until its side, bare blade at bench (-0.405, -0.19) on a real table. 7 items in the real-table layout.
+Roller: 'Roller head' turns white while it carries glue.

@@ -1,0 +1,6 @@
+IMPORTED
+2026-12-06 05:14:27
+Meshes: Aigis laminated blade (3332 vertices), Aigis shaped handle (754 vertices). Materials: 4.
+Scene: 'Assembly blade - Aigis' made as a copy of 'Assembly blade - becomes playable'.
+Layout on a real table: first blade at bench (-0.405, -0.212), second at (-0.115, -0.212). 8 items in the list.
+Blade socket: depth 23 cm -> 19 cm, so a blade lying behind the jig is not pulled in.
